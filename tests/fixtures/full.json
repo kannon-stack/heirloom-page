@@ -1,0 +1,21 @@
+{
+  "template": "wedding",
+  "slug": "sarah-and-tom",
+  "title": "Sarah & Tom",
+  "date": "2027-06-12",
+  "headline": "We're getting married!",
+  "story": "We met in 2019 at a friend's \"housewarming\" & never stopped talking.\n\nTom proposed in the garden where we had our first picnic. 💍",
+  "location": { "name": "The Rose Garden", "address": "1 Main St, Springfield", "mapUrl": "https://maps.example.com/rose-garden" },
+  "schedule": [
+    { "time": "4:00 PM", "label": "Ceremony" },
+    { "time": "5:00 PM", "label": "Cocktail hour" },
+    { "time": "6:30 PM", "label": "Dinner & dancing" }
+  ],
+  "photos": [
+    { "file": "one.jpg", "alt": "The two of us at the lake" },
+    { "file": "two.jpg", "alt": "Our first picnic" }
+  ],
+  "rsvp": { "enabled": true, "deadline": "2027-05-01" },
+  "guestbook": { "enabled": true },
+  "sample": true
+}

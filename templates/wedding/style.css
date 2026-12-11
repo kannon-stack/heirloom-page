@@ -1,0 +1,43 @@
+/* Wedding: "warm garden" (provisional direction) */
+:root {
+  --bg: #fbf8f3;
+  --fg: #2f2a26;
+  --muted: #86786e;
+  --accent: #9c5b45;
+  --card: #ffffff;
+  --sage: #8a9a82;
+  --font-head: 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+}
+.hero {
+  padding: 5rem 1.25rem 4rem;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(138, 154, 130, .22), transparent 65%),
+    var(--bg);
+}
+.hero h1 { font-weight: 400; letter-spacing: .02em; }
+.hero .headline { font-style: italic; font-family: var(--font-head); font-size: 1.3rem; }
+.hero .date {
+  display: inline-flex;
+  align-items: center;
+  gap: .9rem;
+  color: var(--accent);
+  font-size: .95rem;
+}
+.hero .date::before, .hero .date::after {
+  content: '';
+  width: 2.5rem;
+  height: 1px;
+  background: var(--sage);
+}
+h2 { font-weight: 400; text-align: center; }
+h2::after {
+  content: '';
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  margin: .6rem auto 0;
+  background: var(--sage);
+}
+.story p, .venue p { text-align: center; }
+button { background: var(--accent); }
+form { box-shadow: 0 2px 14px rgba(60, 40, 30, .08); }
