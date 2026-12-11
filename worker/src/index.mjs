@@ -1,4 +1,5 @@
 import { resolveTarget } from './route.mjs';
+import { handleApi } from './api.mjs';
 
 const plain = (status, text) =>
   new Response(text, { status, headers: { 'content-type': 'text/plain; charset=utf-8' } });
@@ -31,10 +32,7 @@ export default {
       case 'redirect':
         return Response.redirect(new URL(t.location, url).toString(), 301);
       case 'api':
-        return new Response(JSON.stringify({ ok: false, error: 'not implemented' }), {
-          status: 501,
-          headers: { 'content-type': 'application/json' },
-        });
+        return handleApi(request, env, t.path);
       case 'site':
         return serve(request, env, url, `/${t.slug}`, t.path, true);
       case 'marketing':

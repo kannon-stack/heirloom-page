@@ -82,9 +82,13 @@ test('non-GET requests to pages are 405', async () => {
   assert.deepEqual(env.calls, []);
 });
 
-test('api paths are handled by the worker, not the assets', async () => {
+test('api paths are handled by the api module, not served as assets', async () => {
   const env = makeEnv(files);
   const res = await get(env, 'https://memoryweb.test/api/rsvp', { method: 'POST', body: '{}' });
-  assert.equal(res.status, 501);
+  assert.equal(res.status, 400);
+  assert.equal((await res.json()).ok, false);
   assert.deepEqual(env.calls, []);
+  const same = await get(env, 'https://sarah-and-tom.memoryweb.test/api/nope', { method: 'POST', body: '{}' });
+  assert.equal(same.status, 404);
+  assert.equal((await same.json()).ok, false);
 });
