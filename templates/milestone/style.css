@@ -1,0 +1,35 @@
+/* Milestone (birthday, graduation): playful */
+:root {
+  --bg: #fff8ec;
+  --fg: #2a2320;
+  --muted: #7d6b5f;
+  --accent: #e0592a;
+  --card: #ffffff;
+  --pop: #1f8a8a;
+  --font-head: 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+}
+.hero {
+  padding: 4.5rem 1.25rem 3.5rem;
+  background:
+    radial-gradient(circle at 12% 25%, rgba(224, 89, 42, .18) 0 .9rem, transparent 1rem),
+    radial-gradient(circle at 88% 18%, rgba(31, 138, 138, .2) 0 1.2rem, transparent 1.3rem),
+    radial-gradient(circle at 78% 82%, rgba(224, 89, 42, .14) 0 .7rem, transparent .8rem),
+    radial-gradient(circle at 20% 80%, rgba(31, 138, 138, .16) 0 1rem, transparent 1.1rem),
+    var(--bg);
+}
+.hero h1 { font-weight: 800; letter-spacing: -.01em; }
+.hero .headline { font-weight: 600; color: var(--pop); font-size: 1.25rem; }
+.hero .date {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: .35rem 1rem;
+  border-radius: 999px;
+  font-size: .9rem;
+}
+h2 { font-weight: 800; color: var(--pop); }
+.schedule li { border-bottom: 2px dotted rgba(0, 0, 0, .15); }
+.schedule .time { color: var(--accent); }
+.gallery img { border-radius: 1rem; }
+button { background: var(--pop); }
+form { border-radius: 1rem; }

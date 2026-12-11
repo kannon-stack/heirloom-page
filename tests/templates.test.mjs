@@ -10,7 +10,7 @@ const full = fixture('full');
 const base = fixture('base');
 
 // Templates that exist so far; Task 11 asserts this equals TEMPLATES.
-export const IMPLEMENTED = ['wedding'];
+export const IMPLEMENTED = ['wedding', 'milestone'];
 
 async function renderer(name) {
   const mod = await import(pathToFileURL(join(import.meta.dirname, '..', 'templates', name, 'render.mjs')).href);
