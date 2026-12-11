@@ -1,0 +1,29 @@
+/* Baby (shower, gender reveal): soft and neutral by default.
+   Set "theme" in content.json to one of: blush, sage, sky. No theme = the neutral cream below. */
+:root {
+  --bg: #fdfaf6;
+  --fg: #2e2a28;
+  --muted: #84786f;
+  --accent: #b08968;
+  --card: #ffffff;
+  --wash: rgba(176, 137, 104, .14);
+  --font-head: 'Gill Sans', 'Trebuchet MS', 'Segoe UI', system-ui, sans-serif;
+}
+.theme-blush { --bg: #fff6f6; --accent: #c4707f; --wash: rgba(196, 112, 127, .16); }
+.theme-sage { --bg: #f6faf5; --accent: #6f8f72; --wash: rgba(111, 143, 114, .16); }
+.theme-sky { --bg: #f5f9fd; --accent: #5b87b5; --wash: rgba(91, 135, 181, .16); }
+.hero {
+  padding: 4.5rem 1.25rem 3.5rem;
+  background:
+    radial-gradient(circle at 15% 20%, var(--wash) 0 3rem, transparent 3.1rem),
+    radial-gradient(circle at 85% 70%, var(--wash) 0 4rem, transparent 4.1rem),
+    var(--bg);
+}
+.hero h1 { font-weight: 300; letter-spacing: .03em; }
+.hero .headline { color: var(--accent); font-size: 1.2rem; }
+.hero .date { letter-spacing: .14em; font-weight: 500; }
+h2 { font-weight: 400; letter-spacing: .04em; text-align: center; }
+.story p, .venue p { text-align: center; }
+.gallery img { border-radius: 50% 50% 1rem 1rem / 35% 35% 1rem 1rem; }
+form { border-radius: 1.25rem; }
+button { background: var(--accent); border-radius: 999px; }

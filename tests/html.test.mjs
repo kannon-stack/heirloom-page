@@ -62,3 +62,9 @@ test('formatDate does not shift with the system timezone', () => {
     assert.equal(out, 'June 12, 2027', `TZ=${TZ}`);
   }
 });
+
+test('layout puts an escaped bodyClass on the body, or a bare body', () => {
+  const withClass = layout({ title: 't', description: 'd', body: raw(''), bodyClass: 'theme-"x"' });
+  assert.ok(withClass.includes('<body class="theme-&quot;x&quot;">'));
+  assert.ok(layout({ title: 't', description: 'd', body: raw('') }).includes('<body>'));
+});

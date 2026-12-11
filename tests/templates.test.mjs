@@ -10,7 +10,7 @@ const full = fixture('full');
 const base = fixture('base');
 
 // Templates that exist so far; Task 11 asserts this equals TEMPLATES.
-export const IMPLEMENTED = ['wedding', 'milestone'];
+export const IMPLEMENTED = ['wedding', 'milestone', 'baby'];
 
 async function renderer(name) {
   const mod = await import(pathToFileURL(join(import.meta.dirname, '..', 'templates', name, 'render.mjs')).href);
@@ -50,3 +50,20 @@ for (const name of IMPLEMENTED) {
     assert.ok(!out.includes('Sample site'));
   });
 }
+
+test('every launch template is implemented', () => {
+  assert.deepEqual([...IMPLEMENTED].sort(), [...TEMPLATES].sort());
+});
+
+test('a theme becomes a body class on every template; no theme means a bare body', async () => {
+  for (const name of IMPLEMENTED) {
+    const render = await renderer(name);
+    assert.ok(render({ ...full, template: name, theme: 'blush' }).includes('<body class="theme-blush">'), name);
+    assert.ok(render({ ...full, template: name }).includes('<body>'), name);
+  }
+});
+
+test('baby style defines the three soft themes', () => {
+  const css = readFileSync(new URL('../templates/baby/style.css', import.meta.url), 'utf8');
+  for (const t of ['.theme-blush', '.theme-sage', '.theme-sky']) assert.ok(css.includes(t), t);
+});

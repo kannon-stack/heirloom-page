@@ -34,6 +34,9 @@ export function validateContent(content) {
   for (const k of ['headline', 'story']) {
     if (c[k] !== undefined && typeof c[k] !== 'string') errors.push(`${k} must be a string`);
   }
+  if (c.theme !== undefined && !(typeof c.theme === 'string' && /^[a-z-]{1,20}$/.test(c.theme))) {
+    errors.push('theme must match ^[a-z-]{1,20}$');
+  }
   if (c.sample !== undefined && typeof c.sample !== 'boolean') errors.push('sample must be a boolean');
 
   if (c.location !== undefined) {

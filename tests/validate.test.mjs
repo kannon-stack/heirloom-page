@@ -59,3 +59,9 @@ test('title length and rsvp/guestbook shapes', () => {
   assert.equal(bad({ rsvp: { enabled: true, deadline: '2027-05-01' } }).ok, true);
   assert.equal(bad({ guestbook: { enabled: true } }).ok, true);
 });
+
+test('theme is an optional short lowercase slug', () => {
+  assert.equal(bad({ theme: 'blush' }).ok, true);
+  assert.equal(bad({ theme: 'warm-sage' }).ok, true);
+  for (const theme of ['Blush', 'x'.repeat(21), 'a b', 5, '']) assert.equal(bad({ theme }).ok, false, String(theme));
+});

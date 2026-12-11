@@ -20,5 +20,6 @@ ${guestbookSection(c)}
     description: c.headline || description,
     body,
     sample: c.sample === true,
+    bodyClass: c.theme ? `theme-${c.theme}` : '',
   });
 }

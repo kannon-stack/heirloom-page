@@ -34,7 +34,7 @@ export function html(strings, ...values) {
   return new SafeHtml(out);
 }
 
-export function layout({ title, description, body, sample = false }) {
+export function layout({ title, description, body, sample = false, bodyClass = '' }) {
   const ribbon = sample ? '<div class="sample-ribbon">Sample site by Memory Web</div>' : '';
   return `<!doctype html>
 <html lang="en">
@@ -47,7 +47,7 @@ export function layout({ title, description, body, sample = false }) {
 <link rel="stylesheet" href="./style.css">
 <script src="./client.js" defer></script>
 </head>
-<body>
+<body${bodyClass ? ` class="${esc(bodyClass)}"` : ''}>
 ${ribbon}${render(body)}
 </body>
 </html>
