@@ -1,0 +1,27 @@
+{
+  "template": "milestone",
+  "slug": "marcus-turns-40",
+  "title": "Marcus Turns 40",
+  "date": "2027-03-20",
+  "headline": "Forty and fabulous. Come celebrate!",
+  "story": "Four decades, one very patient family, and more good friends than any one person deserves. Marcus says he wants no speeches, just good food and louder laughter.\n\nBring your best stories. The worst ones are even better.",
+  "location": {
+    "name": "Lakeside Brewhouse",
+    "address": "42 Harbor Road, Springfield",
+    "mapUrl": "https://maps.example.com/lakeside-brewhouse"
+  },
+  "schedule": [
+    { "time": "7:00 PM", "label": "Doors and drinks" },
+    { "time": "8:00 PM", "label": "Toasts (short ones, we promise)" },
+    { "time": "9:00 PM", "label": "Music and games" }
+  ],
+  "photos": [
+    { "file": "photo-1.svg", "alt": "Illustration of colorful balloons" },
+    { "file": "photo-2.svg", "alt": "Illustration of falling confetti" },
+    { "file": "photo-3.svg", "alt": "Illustration of rolling hills at golden hour" },
+    { "file": "photo-4.svg", "alt": "Illustration of the sun over a lake" }
+  ],
+  "rsvp": { "enabled": true, "deadline": "2027-03-06" },
+  "guestbook": { "enabled": true },
+  "sample": true
+}

@@ -1,0 +1,28 @@
+{
+  "template": "wedding",
+  "slug": "sarah-and-tom",
+  "title": "Sarah & Tom",
+  "date": "2027-06-12",
+  "headline": "We're getting married!",
+  "story": "We met at a friend's housewarming and talked in the kitchen until the lights came up. Neither of us remembers the party, only the conversation.\n\nThree years later, Tom proposed in the garden where we had our very first picnic. We said yes before he finished the question.\n\nWe can't wait to celebrate with the people who made us who we are.",
+  "location": {
+    "name": "The Rose Garden Pavilion",
+    "address": "100 Garden Way, Springfield",
+    "mapUrl": "https://maps.example.com/rose-garden-pavilion"
+  },
+  "schedule": [
+    { "time": "4:00 PM", "label": "Ceremony" },
+    { "time": "5:00 PM", "label": "Cocktail hour in the garden" },
+    { "time": "6:30 PM", "label": "Dinner & dancing" },
+    { "time": "10:30 PM", "label": "Sparkler send-off" }
+  ],
+  "photos": [
+    { "file": "photo-1.svg", "alt": "Illustration of a sunset over rolling hills" },
+    { "file": "photo-2.svg", "alt": "Illustration of the sun low over a quiet lake" },
+    { "file": "photo-3.svg", "alt": "Illustration of a flower-covered wedding arch" },
+    { "file": "photo-4.svg", "alt": "Illustration of a moonlit evening" }
+  ],
+  "rsvp": { "enabled": true, "deadline": "2027-05-01" },
+  "guestbook": { "enabled": true },
+  "sample": true
+}

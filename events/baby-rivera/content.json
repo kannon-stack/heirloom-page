@@ -1,0 +1,28 @@
+{
+  "template": "baby",
+  "slug": "baby-rivera",
+  "title": "Baby Rivera",
+  "date": "2027-04-17",
+  "headline": "A little one is on the way",
+  "story": "Ana and Luis are expecting their first baby this summer, and we would love for you to join us for a relaxed afternoon of brunch, games and cake.\n\nYour company is the best gift, but if you'd like to bring something, books for the baby's first library are always welcome.",
+  "location": {
+    "name": "Maple Street Community Room",
+    "address": "7 Maple Street, Springfield",
+    "mapUrl": "https://maps.example.com/maple-street-community-room"
+  },
+  "schedule": [
+    { "time": "1:00 PM", "label": "Welcome and brunch" },
+    { "time": "2:00 PM", "label": "Games" },
+    { "time": "3:00 PM", "label": "Gifts and cake" }
+  ],
+  "photos": [
+    { "file": "photo-1.svg", "alt": "Illustration of a crescent moon and stars" },
+    { "file": "photo-2.svg", "alt": "Illustration of soft balloons" },
+    { "file": "photo-3.svg", "alt": "Illustration of gentle green hills" },
+    { "file": "photo-4.svg", "alt": "Illustration of a flower arch" }
+  ],
+  "rsvp": { "enabled": true, "deadline": "2027-04-03" },
+  "guestbook": { "enabled": true },
+  "theme": "sage",
+  "sample": true
+}
