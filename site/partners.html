@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Web for photographers, planners and venues</title>
+<meta name="description" content="Offer your clients a personal event website. Memory Web builds it behind the scenes. Wholesale pricing and a free pilot site.">
+<link rel="stylesheet" href="./style.css">
+<script src="./client.js" defer></script>
+</head>
+<body>
+<nav class="top">
+  <a class="brand" href="./index.html">Memory Web</a>
+  <div class="links"><a href="./index.html#pricing">Pricing</a><a href="./index.html#samples">Examples</a><a href="./intake.html">Start your site</a></div>
+</nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Offer your clients a website for their big day.</h1>
+  <p class="lead">You focus on your craft. We build and host the event site, with your name on it if you like.</p>
+  <a class="btn" href="#partner-form">Become a partner</a>
+</div></header>
+
+<main class="wrap">
+  <section class="block">
+    <h2>What you get</h2>
+    <ol class="steps">
+      <li><strong>A site your clients will love.</strong> Wedding, birthday, baby shower and milestone pages with RSVPs, a gallery and a guestbook.</li>
+      <li><strong>Wholesale pricing.</strong> Celebrate sites cost you $195 each (the public price is $349). You set the price you charge your client.</li>
+      <li><strong>Fast, simple delivery.</strong> Send one form and a photo link. We deliver within 48&ndash;72 hours.</li>
+    </ol>
+    <p class="small">Sites are co-branded by default. White-label (no Memory Web name) is available. We handle hosting and renewals, so there is nothing for you to maintain.</p>
+  </section>
+
+  <section class="block">
+    <h2>Start with a free pilot</h2>
+    <p>Your first pilot site is free: one Celebrate site for a real client of yours. In return we ask for 30 days of honest feedback and a short testimonial if you are happy with the result. There is no commitment after that.</p>
+  </section>
+
+  <section class="block" id="partner-form">
+    <h2>Tell us about your business</h2>
+    <form data-kind="partner">
+      <label>Your name <input name="name" required maxlength="100" autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+      <label>Business name <input name="business" maxlength="100"></label>
+      <label>What do you do?
+        <select name="role">
+          <option value="photographer">Photographer</option>
+          <option value="planner">Planner</option>
+          <option value="venue">Venue</option>
+          <option value="dj">DJ</option>
+          <option value="florist">Florist</option>
+          <option value="caterer">Caterer</option>
+          <option value="other">Something else</option>
+        </select>
+      </label>
+      <label>Your business website or social page <input name="business_site" maxlength="200"></label>
+      <label>Anything we should know? <textarea name="message" rows="3" maxlength="1000"></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </section>
+</main>
+
+<footer>Memory Web &middot; <a href="./index.html">Back to home</a></footer>
+</body>
+</html>

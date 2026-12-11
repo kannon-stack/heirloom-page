@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Web: a personal website for your celebration</title>
+<meta name="description" content="Memory Web builds a personal website for your wedding, birthday, baby shower or milestone. You share the details, we do the rest. Hosting included.">
+<link rel="stylesheet" href="./style.css">
+<script src="./client.js" defer></script>
+</head>
+<body>
+<nav class="top">
+  <a class="brand" href="./index.html">Memory Web</a>
+  <div class="links"><a href="#pricing">Pricing</a><a href="#samples">Examples</a><a href="./partners.html">For vendors</a><a href="./intake.html">Start your site</a></div>
+</nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Your celebration, beautifully remembered.</h1>
+  <p class="lead">A personal website for your wedding, birthday, baby shower, graduation or milestone. You share the details, we build it, and hosting is included.</p>
+  <a class="btn" href="./intake.html">Start your site</a>
+</div></header>
+
+<main class="wrap">
+  <section class="block">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Tell us about your event.</strong> A short form: names, date, place, your story, a link to your photos.</li>
+      <li><strong>We build it.</strong> You get a first draft to look over, and two rounds of changes are included.</li>
+      <li><strong>Share the link.</strong> Guests see the details, send RSVPs and sign the guestbook, all from their phones.</li>
+    </ol>
+  </section>
+
+  <section class="block" id="pricing">
+    <h2>Pricing</h2>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Keepsake</h3>
+        <p class="price">$149</p>
+        <ul>
+          <li>One beautiful page for your event</li>
+          <li>Your story, schedule, place and photos</li>
+          <li>A private link you can share</li>
+          <li>One year of hosting included</li>
+        </ul>
+      </div>
+      <div class="tier">
+        <h3>Celebrate</h3>
+        <p class="price">$349</p>
+        <ul>
+          <li>Everything in Keepsake</li>
+          <li>RSVPs collected for you</li>
+          <li>A photo gallery and a guestbook</li>
+          <li>Your own web address, if you have one</li>
+          <li>One year of hosting included</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small">After the first year, keeping your site online is $40 a year for Keepsake and $50 a year for Celebrate. Prices are in US dollars.</p>
+  </section>
+
+  <section class="block" id="samples">
+    <h2>See it in action</h2>
+    <p>These are sample sites made with made-up details, so you can see how a finished page looks and feels.</p>
+    <ul class="samples">
+      <li><a href="/s/sarah-and-tom/">Wedding</a></li>
+      <li><a href="/s/marcus-turns-40/">Birthday</a></li>
+      <li><a href="/s/baby-rivera/">Baby shower</a></li>
+    </ul>
+  </section>
+
+  <section class="block" id="contact">
+    <h2>Questions?</h2>
+    <form data-kind="contact">
+      <label>Your name <input name="name" required maxlength="100" autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+      <label>How can we help? <textarea name="message" rows="4" maxlength="1500"></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </section>
+</main>
+
+<footer>Memory Web &middot; Photographers, planners and venues: <a href="./partners.html">partner with us</a></footer>
+</body>
+</html>

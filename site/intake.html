@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start your Memory Web site</title>
+<meta name="description" content="Tell us about your event and we will build your personal website.">
+<link rel="stylesheet" href="./style.css">
+<script src="./client.js" defer></script>
+</head>
+<body>
+<nav class="top">
+  <a class="brand" href="./index.html">Memory Web</a>
+  <div class="links"><a href="./index.html#pricing">Pricing</a><a href="./index.html#samples">Examples</a><a href="./partners.html">For vendors</a></div>
+</nav>
+
+<main class="wrap">
+  <section class="block">
+    <h1>Tell us about your event</h1>
+    <p>Fill in what you can. We will email you with any questions and send a first draft to look over.</p>
+    <form data-kind="intake">
+      <label>Your name <input name="name" required maxlength="100" autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+
+      <label>What are you celebrating?
+        <select name="event_type" required>
+          <option value="wedding">Wedding</option>
+          <option value="anniversary">Anniversary</option>
+          <option value="birthday">Birthday</option>
+          <option value="graduation">Graduation</option>
+          <option value="baby-shower">Baby shower</option>
+          <option value="gender-reveal">Gender reveal</option>
+          <option value="other">Something else</option>
+        </select>
+      </label>
+      <label>Title for your page (for example, Sarah &amp; Tom) <input name="title" required maxlength="100"></label>
+      <label>Event date <input name="event_date" type="date" required></label>
+      <label>Web address you would like (for example, sarah-and-tom) <input name="preferred_slug" maxlength="40" pattern="[a-z0-9]+(-[a-z0-9]+)*"></label>
+      <label>A short line under the title <input name="headline" maxlength="120"></label>
+      <label>Your story (blank line between paragraphs) <textarea name="story" rows="6" maxlength="2500"></textarea></label>
+
+      <label>Venue name <input name="venue_name" maxlength="100"></label>
+      <label>Venue address <input name="venue_address" maxlength="200"></label>
+      <label>Link to the venue on a map <input name="venue_map_url" type="url" maxlength="300"></label>
+      <label>Schedule, one per line, like "4:00 PM - Ceremony" <textarea name="schedule" rows="4" maxlength="800"></textarea></label>
+      <label>Please RSVP by <input name="rsvp_deadline" type="date"></label>
+
+      <fieldset>
+        <legend>Which package?</legend>
+        <label><input type="radio" name="tier" value="celebrate" checked> Celebrate ($349): RSVPs, gallery, guestbook</label>
+        <label><input type="radio" name="tier" value="keepsake"> Keepsake ($149): one page</label>
+      </fieldset>
+      <label>Colour feel (baby showers only)
+        <select name="theme">
+          <option value="">Neutral</option>
+          <option value="blush">Blush</option>
+          <option value="sage">Sage</option>
+          <option value="sky">Sky</option>
+        </select>
+      </label>
+      <label>Link to a folder with your photos (Google Drive, Dropbox, iCloud) <input name="photo_folder_url" type="url" maxlength="300"></label>
+      <label>Anything else we should know? <textarea name="notes" rows="3" maxlength="1000"></textarea></label>
+
+      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </section>
+</main>
+
+<footer>Memory Web &middot; <a href="./index.html">Back to home</a></footer>
+</body>
+</html>
