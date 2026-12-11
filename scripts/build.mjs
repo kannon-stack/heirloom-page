@@ -48,6 +48,7 @@ export async function build({ root, out }) {
     writeFileSync(join(dest, 'event.json'), JSON.stringify({
       rsvp: Boolean(content.rsvp && content.rsvp.enabled),
       guestbook: Boolean(content.guestbook && content.guestbook.enabled),
+      ...(content.sample ? { sample: true } : {}),
     }));
     if (existsSync(join(evDir, 'photos'))) cpSync(join(evDir, 'photos'), join(dest, 'photos'), { recursive: true });
     slugs.push(folder);

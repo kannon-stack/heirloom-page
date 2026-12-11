@@ -90,3 +90,10 @@ test('stale output from a removed event is cleared', async () => {
   await build({ root, out });
   assert.ok(!existsSync(join(out, 'old-event')));
 });
+
+test('event.json marks sample events so the Worker can treat them as demos', async () => {
+  const { root, out } = makeRoot();
+  addEvent(root, 'sample-event', ev('sample-event', { rsvp: { enabled: true }, guestbook: { enabled: true }, sample: true }));
+  await build({ root, out });
+  assert.deepEqual(JSON.parse(readFileSync(join(out, 'sample-event', 'event.json'), 'utf8')), { rsvp: true, guestbook: true, sample: true });
+});

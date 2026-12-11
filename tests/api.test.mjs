@@ -6,6 +6,7 @@ import { makeDb } from './helpers/d1-sqlite.mjs';
 const events = {
   '/sarah-and-tom/event.json': { rsvp: true, guestbook: true },
   '/quiet-event/event.json': { rsvp: false, guestbook: false },
+  '/demo-event/event.json': { rsvp: true, guestbook: true, sample: true },
 };
 
 function makeEnv() {
@@ -165,4 +166,24 @@ test('lead validation: kind, required fields, payload size', async () => {
   assert.equal((await call(env, 'POST', '/api/lead', { ...ok, payload: { blob: 'x'.repeat(7000) } })).res.status, 400);
   assert.equal(count(env, 'leads'), 0);
   assert.equal((await call(env, 'POST', '/api/lead', ok)).res.status, 200);
+});
+
+test('sample (demo) events accept submissions but store nothing, so showcases cannot collect public spam', async () => {
+  const env = makeEnv();
+  const r1 = await call(env, 'POST', '/api/rsvp', rsvp({ slug: 'demo-event' }));
+  assert.equal(r1.res.status, 200);
+  assert.equal(r1.json.ok, true);
+  const r2 = await call(env, 'POST', '/api/guestbook', { slug: 'demo-event', name: 'Visitor', message: 'Hello' });
+  assert.equal(r2.res.status, 200);
+  assert.equal(r2.json.ok, true);
+  assert.equal(count(env, 'rsvps'), 0);
+  assert.equal(count(env, 'guestbook'), 0);
+  const g = await call(env, 'GET', '/api/guestbook', undefined, '?slug=demo-event');
+  assert.deepEqual(g.json.entries, []);
+});
+
+test('sample events still reject invalid submissions like real ones', async () => {
+  const env = makeEnv();
+  const { res } = await call(env, 'POST', '/api/rsvp', rsvp({ slug: 'demo-event', email: 'not-an-email' }));
+  assert.equal(res.status, 400);
 });
