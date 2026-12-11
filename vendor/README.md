@@ -12,4 +12,4 @@ Everything the partner needs to pitch local vendors. Each file is a plain markdo
 
 Keep the prices in these files in step with `ops/crm/pricing.csv` and the pricing on the website. If you change one, change them all.
 
-A designed PDF of the one-pager (made in Canva) is a later step and needs the owner's OK before it is created.
+A designed one-pager was made in Canva (design id DAHdZDeRi9U, https://canva.link/xjl778zi1lb2vbe) and exported as a US Letter PDF.
