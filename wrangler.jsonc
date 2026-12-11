@@ -7,9 +7,9 @@
     {
       "binding": "DB",
       "database_name": "memory-web",
-      "database_id": "REPLACE_IN_TASK_8",
+      "database_id": "2fed2945-4d98-4c43-a360-f1d21828dbca",
       "migrations_dir": "worker/migrations"
     }
   ],
-  "vars": { "BASE_DOMAIN": "localhost" }
+  "vars": { "BASE_DOMAIN": "memory-web.dylanborgen.workers.dev" }
 }
