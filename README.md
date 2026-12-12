@@ -1,4 +1,4 @@
-# Memory Web
+# Heirloom Page
 
 Personalized, hosted websites for life events. See `docs/superpowers/specs/` for the design and `docs/superpowers/plans/` for the implementation plan.
 

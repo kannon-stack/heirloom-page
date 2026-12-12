@@ -1,6 +1,6 @@
 # Pilot offer
 
-**Your first Memory Web site is free.**
+**Your first Heirloom Page site is free.**
 
 ## What is included
 - One Celebrate site (RSVPs, photo gallery, guestbook) for a real client of yours.

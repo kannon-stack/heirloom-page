@@ -20,7 +20,7 @@ Target: **3 hours or less** per site, start to finish. Log the real hours in `op
 - Two revision rounds are included while building. For 30 days after launch, small edits are batched once a month. Anything beyond that is a paid add-on.
 - Keepsake: one page, hosting for a year, RSVP and guestbook off, no custom domain. Celebrate: RSVP, gallery, guestbook, custom domain.
 - Photos are host-supplied only. There are no guest uploads yet.
-- Renewals are billed by Memory Web directly, even for vendor-resold sites. A site not renewed is archived for 90 days, the host is offered an export of RSVPs and guestbook, then it is deleted.
+- Renewals are billed by Heirloom Page directly, even for vendor-resold sites. A site not renewed is archived for 90 days, the host is offered an export of RSVPs and guestbook, then it is deleted.
 - Event sites are `noindex` and unlisted. Never post a client's site link publicly without their say-so.
 - Children's photos: confirm the adult hosting the event is the one supplying and approving them.
 

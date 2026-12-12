@@ -45,7 +45,7 @@ test('layout is a noindex full document that escapes the title', () => {
 
 test('layout shows the sample ribbon only when sample is true', () => {
   const doc = layout({ title: 't', description: 'd', body: raw(''), sample: true });
-  assert.ok(doc.includes('Sample site by Memory Web'));
+  assert.ok(doc.includes('Sample site by Heirloom Page'));
 });
 
 test('formatDate formats a calendar date', () => {

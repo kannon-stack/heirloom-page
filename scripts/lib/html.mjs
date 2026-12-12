@@ -35,7 +35,7 @@ export function html(strings, ...values) {
 }
 
 export function layout({ title, description, body, sample = false, bodyClass = '' }) {
-  const ribbon = sample ? '<div class="sample-ribbon">Sample site by Memory Web</div>' : '';
+  const ribbon = sample ? '<div class="sample-ribbon">Sample site by Heirloom Page</div>' : '';
   return `<!doctype html>
 <html lang="en">
 <head>

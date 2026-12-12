@@ -32,7 +32,7 @@ for (const name of IMPLEMENTED) {
     assert.ok(out.includes('noindex'));
     assert.ok(out.includes('Sarah &amp; Tom'));
     assert.ok(!out.includes('<title>Sarah & Tom'));
-    assert.ok(out.includes('Sample site by Memory Web'));
+    assert.ok(out.includes('Sample site by Heirloom Page'));
     const order = ['class="hero"', 'class="story"', 'class="schedule"', 'class="venue"', 'class="gallery"', 'class="rsvp"', 'class="guestbook"'];
     const at = order.map((s) => out.indexOf(s));
     assert.ok(at.every((i) => i >= 0), `all sections present: ${at}`);

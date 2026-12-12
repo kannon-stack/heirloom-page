@@ -1,4 +1,4 @@
-# Memory Web for photographers, planners and venues
+# Heirloom Page for photographers, planners and venues
 
 **Give your clients a personal website for their big day. We build and host it. You get paid.**
 
@@ -8,7 +8,7 @@ A beautiful page for their wedding, birthday, baby shower or milestone: the stor
 ## What you get
 - **Wholesale price of $195** per Celebrate site (the public price is $349). You set the price you charge your client and keep the difference.
 - **Nothing to build or maintain.** You send one short form and a link to the photos. We deliver within 48–72 hours.
-- **Your name on it.** Sites are co-branded by default. White-label (no Memory Web name) is available as an upgrade.
+- **Your name on it.** Sites are co-branded by default. White-label (no Heirloom Page name) is available as an upgrade.
 - **Hosting and renewals handled by us.** We bill the client directly for the yearly renewal, so you never chase anyone.
 
 ## Start with a free pilot
